@@ -8,7 +8,7 @@
 
 一款基于Android无障碍服务的开屏广告自动跳过应用。
 
-[📥 下载APK](https://github.com/你的用户名/ADjump/releases/latest) | [📖 使用文档](#使用方法) | [🐛 问题反馈](https://github.com/你的用户名/ADjump/issues)
+[📥 下载APK](https://github.com/theOrangeShi/ADjump/releases/latest) | [📖 使用文档](#使用方法) | [🐛 问题反馈](https://github.com/theOrangeShi/ADjump/issues)
 
 </div>
 
@@ -38,7 +38,7 @@
 
 **方式1：从Releases下载（推荐）**
 
-访问 [Releases页面](https://github.com/你的用户名/ADjump/releases/latest) 下载最新版本APK。
+访问 [Releases页面](https://github.com/theOrangeShi/ADjump/releases/latest) 下载最新版本APK。
 
 **方式2：自行构建**
 
