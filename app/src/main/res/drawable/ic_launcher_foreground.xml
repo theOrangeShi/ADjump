@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="27"
+        android:translateY="27">
+        
+        <!-- Skip icon -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M6,18l8.5,-6L6,6v12zM16,6v12h2V6h-2z" />
+        
+        <!-- Forward/Skip symbol -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M10,6l8.5,6L10,18V6z"
+            android:strokeWidth="1"
+            android:strokeColor="#FFFFFF" />
+    </group>
+</vector>
+

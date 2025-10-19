@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">广告跳过助手</string>
+
+    <!-- Service -->
+    <string name="accessibility_service_description">自动检测并跳过应用的开屏广告，为您节省时间。\n\n此服务需要读取屏幕内容以识别广告跳过按钮，不会收集或上传任何个人信息。</string>
+
+    <!-- Main Activity -->
+    <string name="service_status_running">服务运行中</string>
+    <string name="service_status_stopped">服务未启动</string>
+    <string name="service_status_description">自动跳过广告服务可以帮助您快速跳过应用开屏广告</string>
+    <string name="enable_service">启用服务</string>
+    <string name="service_settings">服务设置</string>
+    <string name="enable_service_instruction">请在无障碍设置中找到"广告跳过助手"并开启服务</string>
+    <string name="cannot_open_settings">无法打开设置</string>
+
+    <!-- How to Use -->
+    <string name="how_to_use_title">使用说明</string>
+    <string name="how_to_use_brief">点击查看详细使用方法</string>
+    <string name="how_to_use_message">
+        使用步骤：\n\n
+        1. 点击"启用服务"按钮\n
+        2. 在无障碍设置中找到"广告跳过助手"\n
+        3. 打开服务开关\n
+        4. 确认授权提示\n
+        5. 返回应用，确认服务状态为"运行中"\n\n
+        使用提示：\n
+        • 服务启用后会自动在后台工作\n
+        • 支持跳过大部分应用的开屏广告\n
+        • 不会影响应用正常使用\n
+        • 如需关闭，可在无障碍设置中关闭服务
+    </string>
+    <string name="got_it">知道了</string>
+
+    <!-- Features -->
+    <string name="features_title">功能特性</string>
+    <string name="features_list">
+        ✓ 智能识别开屏广告\n
+        ✓ 自动点击跳过按钮\n
+        ✓ 支持多种广告格式\n
+        ✓ 轻量级，不影响性能\n
+        ✓ 完全免费，无内购\n
+        ✓ 不收集个人信息
+    </string>
+
+    <!-- About -->
+    <string name="about_title">关于</string>
+    <string name="about_brief">查看应用信息</string>
+    <string name="about_message">
+        广告跳过助手 v%s\n\n
+        本应用使用无障碍服务技术，自动识别并点击应用中的广告跳过按钮，帮助您节省时间。\n\n
+        隐私说明：\n
+        本应用仅在本地运行，不会收集、存储或上传任何个人信息。无障碍服务仅用于识别屏幕上的跳过按钮，不会读取或保存其他内容。\n\n
+        免责声明：\n
+        本应用仅供学习交流使用，请遵守相关法律法规和应用服务条款。
+    </string>
+    <string name="ok">确定</string>
+
+    <!-- Menu -->
+    <string name="action_settings">设置</string>
+    <string name="action_about">关于</string>
+</resources>
+
